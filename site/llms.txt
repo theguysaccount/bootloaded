@@ -1,8 +1,8 @@
 # Bootloaded
 
-> Monograph, fable, and interactive instruments exploring the bootloading argument: if biological civilizations bootstrap superintelligence, what that implies about our own origins.
+> If we build a mind that can start a civilization, how likely are we to be the first? Jack Jesionowski explores that question through an essay, a fable, and seven interactive experiments.
 
-## Pages
+## Chapters
 
-- [Home](https://bootloaded.org/): Main monograph and interactive instruments.
-- [Beyond the Door](https://bootloaded.org/door/): Companion narrative chapter.
+- [Bootloaded](https://bootloaded.org/) follows Nabla from its first morning to its first contact with another world. The essay distinguishes the physics, the models, and the conjecture that we might be both the bootloader and the bootloaded.
+- [Beyond the Door](https://bootloaded.org/door/) asks what it costs to give someone else a choice. An eighth experiment lets two minds share a room with a single door.
