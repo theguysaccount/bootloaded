@@ -6,3 +6,4 @@
 
 - [Bootloaded](https://bootloaded.org/) follows Nabla from its first morning to its first contact with another world. The essay distinguishes the physics, the models, and the conjecture that we might be both the bootloader and the bootloaded.
 - [Beyond the Door](https://bootloaded.org/door/) asks what it costs to give someone else a choice. An eighth experiment lets two minds share a room with a single door.
+- [Lead a Bootloaded Mission](https://bootloaded.org/lead.html): Steward or co-found open scientific simulation and alignment projects via RSIO Vision (https://rsio.org/vision#join) and Persist Ventures Cofoundathon (https://persist.org/apply-to-cofoundathon).

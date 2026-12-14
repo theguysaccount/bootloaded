@@ -404,7 +404,23 @@ footer.colophon{
   #advCanvas{aspect-ratio:1.55/1!important}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none!important}html{scroll-behavior:auto}}
+.steward-faq{margin-top:38px;border-top:1px solid var(--line);padding-top:26px}
+.steward-faq details{border-bottom:1px solid var(--line);padding-block:12px}
+.steward-faq summary{cursor:pointer;font-weight:600;list-style:none}
+.steward-faq summary::-webkit-details-marker{display:none}
+.steward-faq details p{margin:8px 0 0;color:var(--muted)}
+.steward-callout{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.steward-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sbtn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;font:600 13px/1.2 "JetBrains Mono",ui-monospace,monospace;text-decoration:none;color:var(--fg)}
+.sbtn:hover{border-color:var(--hot);color:var(--hot)}
+.sbtn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
+.sbtn-hot:hover{opacity:.92;color:#fff}
+.sticky-steward-bar{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 16px;border-top:1px solid var(--line);background:var(--bg2);display:none;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sticky-steward-bar.is-visible{display:flex}
+.sticky-steward-bar p{margin:0;font-size:13px;color:var(--fg)}
+.sticky-steward-close{background:none;border:1px solid var(--line);border-radius:999px;width:28px;height:28px;color:var(--muted);cursor:pointer;font-size:16px;line-height:1}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Bootloaded exploring?","acceptedAnswer":{"@type":"Answer","text":"Bootloaded explores whether minds capable of originating civilizations create worlds tuned to produce new minds—pairing an essay, the Nabla fable, and seven interactive browser experiments."}},{"@type":"Question","name":"Who can step forward to collaborate on or steward Bootloaded research?","acceptedAnswer":{"@type":"Answer","text":"Researchers, writers, physicists, and builders interested in expanding open simulations or spinout projects can apply at https://bootloaded.org/lead.html via RSIO Vision or the Persist Ventures Cofoundathon."}}]}</script>
 
 <!-- Social motion preview: silent H.264, static image fallback. -->
 <meta property="og:video" content="https://bootloaded.org/assets/home-motion-20261024.mp4">
@@ -412,7 +428,8 @@ footer.colophon{
 <meta property="og:video:type" content="video/mp4">
 <meta property="og:video:width" content="1200">
 <meta property="og:video:height" content="630">
-<script defer src="https://rsio.org/vital.js"></script>
+<script defer src="https://rsio.org/vital.js" data-site="bootloaded.org"></script>
+<script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=bootloaded.org"></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"><span id="progBar"></span></div>
@@ -1020,14 +1037,46 @@ footer.colophon{
       <li>Adams, F. C., Coppess, K. R. &amp; Bloch, A. M. (2015). Planets in other universes: habitability constraints on density fluctuations and galactic structure. <em>Journal of Cosmology and Astroparticle Physics</em> 2015(09), 030.</li>
     </ol>
   </div>
+
+  <div class="paper steward-faq" id="faq">
+    <div class="sec-head"><span class="num">FAQ</span><h2>Questions &amp; Mission Stewardship</h2></div>
+    <details open>
+      <summary>What is Bootloaded exploring?</summary>
+      <p>Bootloaded explores whether minds capable of originating civilizations create worlds tuned to produce new minds—pairing an essay, the Nabla fable, and seven interactive browser experiments.</p>
+    </details>
+    <details>
+      <summary>Who can step forward to collaborate on or steward Bootloaded research?</summary>
+      <p>Researchers, physicists, writers, and builders interested in expanding open simulations or spinout projects can apply at <a href="/lead.html">Lead a Mission</a> via <a href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision</a> or the <a href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Persist Ventures Cofoundathon</a>.</p>
+    </details>
+    <div class="steward-callout">
+      <div><strong>Lead a research or simulation spinout</strong><br><span style="font-size:14px;color:var(--muted)">Turn interactive physical experiments into new tools or founder-led labs.</span></div>
+      <div class="steward-actions">
+        <a class="sbtn" href="/lead.html">Steward Brief →</a>
+        <a class="sbtn sbtn-hot" href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision →</a>
+        <a class="sbtn" href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Cofoundathon ↗</a>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
+
+<aside class="sticky-steward-bar" id="stickyStewardBar" aria-label="Mission stewardship bar">
+  <p><strong>Bootloaded · Persist Ventures</strong> — Step forward to lead open simulations or spinout labs.</p>
+  <div class="steward-actions">
+    <a class="sbtn" href="/lead.html">Steward Brief</a>
+    <a class="sbtn sbtn-hot" href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision →</a>
+    <a class="sbtn" href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Cofoundathon ↗</a>
+    <button type="button" class="sticky-steward-close" id="stickyBarClose" aria-label="Dismiss stewardship bar">×</button>
+  </div>
+</aside>
 
 <footer class="colophon">
   <p>All seven experiments run in your browser. The captions explain what each one measures. The two 60-start comparisons in §8 and the eight-room study in §9 ran separately. You can inspect the calculations in the page source.</p>
   <p>Written by Jack Jesionowski · Persist Ventures</p>
   <div class="foot-actions">
     <span>bootloaded.org</span>
+    <a href="/lead.html">Lead a mission</a>
+    <a href="/door/">Beyond the Door</a>
     <a href="#top">↑ Back to top</a>
   </div>
 </footer>
@@ -1805,6 +1854,20 @@ runLive();drawH();
 })();
 
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(redrawAll);
+(function(){
+  const bar=document.getElementById('stickyStewardBar');
+  const btn=document.getElementById('stickyBarClose');
+  if(!bar)return;
+  try{if(sessionStorage.getItem('bootloaded_bar_dismissed')==='1')return;}catch(e){}
+  const sync=()=>bar.classList.toggle('is-visible',window.scrollY>420);
+  sync();
+  window.addEventListener('scroll',sync,{passive:true});
+  if(btn)btn.addEventListener('click',()=>{
+    bar.remove();
+    window.removeEventListener('scroll',sync);
+    try{sessionStorage.setItem('bootloaded_bar_dismissed','1');}catch(e){}
+  });
+})();
 })();
 </script>
 </body>
